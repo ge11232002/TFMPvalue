@@ -1,4 +1,5 @@
 .Rproj.user
+.posit
 .Rhistory
 .RData
 src/*.o
