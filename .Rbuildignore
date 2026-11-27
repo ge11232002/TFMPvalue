@@ -1,5 +1,6 @@
 ^.*\.Rproj$
 ^\.Rproj\.user$
+^\.posit$
 ^\.travis\.yml$
 ^README\.md$
 .gitignore
